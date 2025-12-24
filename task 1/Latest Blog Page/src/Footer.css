@@ -1,0 +1,144 @@
+/* === FOOTER SECTION === */
+.footer {
+  width: auto;
+  min-height: 350px;
+  margin: 0 auto;
+  background: #222;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+.footer-inner {
+  /* width: 100%; */
+  /* padding: 120px 200px; */
+  padding: 120px 120px;
+  display: flex;
+  align-items: flex-start;
+  box-sizing: border-box;
+}
+
+/* === BRAND (Olivia) === */
+.footer-brand {
+  width: 350px;
+  height: 95px;
+  font-family: "Times New Roman", Georgia, serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 64px;
+  line-height: 100%;
+  margin-left: 10px;
+  margin-top: 35px;
+}
+
+/* === COLUMNS WRAPPER === */
+.footer-columns {
+  /* margin-left: 187px; */
+  display: flex;
+  column-gap: 100px;
+}
+
+/* Individual column blocks */
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  row-gap: 30px;
+}
+
+/* Widths close to Figma values */
+.footer-col-pages {
+  width: 100px;
+}
+
+.footer-col-categories {
+  width: 100px;
+}
+
+.footer-col-contact {
+  width: 100px;
+}
+
+.footer-col-other {
+  width: 100px;
+}
+
+/* Column heading (Pages / Categories / Contact / Other) */
+.footer-title {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+}
+
+/* Links text inside columns */
+.footer-link {
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  cursor: pointer;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
+
+@media (min-width: 772px) and (max-width: 1024px) {
+  .menu {
+    display: block;
+  }
+  .navbar-nav {
+    display: none;
+  }
+  .cards-grid {
+    grid-template-columns: auto auto;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 772px) {
+  .menu {
+    display: block;
+  }
+  .navbar-nav {
+    display: none;
+  }
+  .cards-grid {
+    grid-template-columns: auto auto;
+  }
+  .card {
+    width: 250px;
+  }
+  .newsletter-heading {
+    font-size: 2.3rem;
+  }
+}
+
+@media (min-width: 480px) and (max-width: 576px) {
+  .menu {
+    display: block;
+  }
+  .navbar-nav {
+    display: none;
+  }
+  .cards-grid {
+    grid-template-columns: auto;
+  }
+  .card {
+    width: 350px;
+  }
+  .newsletter-heading {
+    font-size: 2rem;
+  }
+  .newsletter-form {
+    grid-template-columns: auto;
+  }
+  .newsletter-input {
+    max-width: 243px;
+  }
+  .newsletter-button {
+    max-width: 200px;
+  }
+}

@@ -1,0 +1,139 @@
+.product-showcase {
+  padding: 6rem 1.5rem 4rem;
+  background-color: #FDFDF3; /* Amara Cream */
+}
+
+@media (min-width: 768px) {
+  .product-showcase {
+    padding: 8rem 4rem 6rem;
+  }
+}
+
+.product-showcase__header {
+  text-align: center;
+  margin-bottom: 5rem;
+}
+
+.product-showcase__tag {
+  display: block;
+  font-family: "Inter", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  color: #888;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.product-showcase__title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 3rem;
+  font-weight: 400;
+  color: #3e4c59;
+}
+
+@media (min-width: 768px) {
+  .product-showcase__title {
+    font-size: 4rem;
+  }
+}
+
+.product-showcase__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  max-width: 80rem; /* Wider container */
+  margin: 0 auto 5rem;
+}
+
+@media (min-width: 900px) {
+  .product-showcase__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4rem;
+  }
+}
+
+/* Product Card Styling */
+.product-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 0;
+  cursor: pointer;
+}
+
+.product-card:hover .product-card__image {
+  transform: scale(1.05); /* Zoom effect on hover */
+}
+
+/* Image Container becomes the pink blob */
+.product-card__image-container {
+  width: 100%;
+  background-color: #ffece5; /* The specific peach-pink */
+  padding: 4rem 3rem; /* Space around the box */
+  margin-bottom: 2.5rem;
+  border-top-left-radius: 75px;
+  border-top-right-radius: 75px;
+  border-bottom-left-radius: 75px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+
+}
+
+.product-card__image {
+  width: 100%;
+  max-width: 340px; /* Specific box size control */
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 20px 30px rgba(0,0,0,0.15));
+  transition: transform 0.3s ease;
+}
+
+.product-card__content {
+  width: 100%;
+}
+
+.product-card__title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2.5rem;
+  color: #3e4c59;
+  margin-bottom: 0.5rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.product-card__subtitle {
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  color: #555;
+  letter-spacing: 0.02em;
+}
+
+.product-showcase__footer {
+  text-align: center;
+}
+
+.product-showcase__view-btn {
+  background-color: #3e4c59;
+  color: white;
+  padding: 1rem 3rem;
+  font-family: "Inter", sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  font-weight: 600;
+  text-transform: uppercase;
+  border-radius: 4px; 
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(62, 76, 89, 0.2);
+}
+
+.product-showcase__view-btn:hover {
+  background-color: #2d3a46;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(62, 76, 89, 0.3);
+}

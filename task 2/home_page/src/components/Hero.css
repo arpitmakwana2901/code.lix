@@ -1,0 +1,133 @@
+.hero {
+  position: relative;
+  width: 100%;
+  height: 85vh; /* Large hero area */
+  min-height: 600px;
+  overflow: hidden;
+  background-color: #EAE3D9; /* Fallback color matching image tone */
+}
+
+.hero__bg-container {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.hero__bg-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero__content-wrapper {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  /* align-items: center; */
+  justify-content: flex-end; /* Text on the right */
+  padding: 0 2rem;
+}
+
+@media (min-width: 1024px) {
+  .hero__content-wrapper {
+    padding-right: 8rem;
+  }
+}
+
+.hero__text-content {
+  max-width: 25rem;
+  text-align: left;
+  margin-bottom: 300px;
+}
+
+.hero__title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 3.5rem;
+  line-height: 1.1;
+  color: #555E63; /* Dark grey-ish text from image */
+  /* margin-bottom: 1.5rem; */
+  font-weight: 800px;
+}
+
+@media (min-width: 768px) {
+  .hero__title {
+    font-size: 5rem;
+  }
+}
+
+.hero__subtitle {
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #666;
+  margin-bottom: 15px;
+  max-width: 25rem;
+}
+
+.hero__cta-btn {
+  background-color: #C59D8E; 
+  color: white;
+  padding: 0.875rem 2.5rem;
+  border-radius: 4px;
+  font-family: "Inter", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: opacity 0.3s ease;
+}
+
+.hero__cta-btn:hover {
+  opacity: 0.9;
+}
+
+.hero__partners-section {
+  padding: 4rem 1.5rem;
+  background-color: #FFFFF8; 
+  text-align: center;
+}
+
+.hero__partners-title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2.5rem;
+  color: #0F2137;
+  margin-bottom: 0.5rem;
+  font-weight: 400;
+}
+
+.hero__partners-subtitle {
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 3rem;
+}
+
+.hero__partners-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+
+.hero__partner-logo {
+  height: 2.5rem;
+  width: auto;
+  object-fit: contain;
+  opacity: 0.9;
+}
+
+/* Specific adjustments for logo sizes */
+.hero__partner-logo[alt="Swiggy Instamart"] {
+  height: 3rem;
+}
+
+.hero__partner-logo[alt="Amazon"] {
+  height: 2rem;
+  margin-top: 0.5rem;
+}

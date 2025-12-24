@@ -1,0 +1,106 @@
+/* Middle section */
+/* ==== MAIN CONTAINER (Figma layout) ==== */
+.newsletter-section {
+  /* width: 100%; */
+  max-width: 1922px;
+  min-height: 340px;
+  margin: 55px auto 0;
+  padding: 0 24px;
+  box-sizing: border-box;
+  background: #222;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid white;
+}
+
+/* Inner wrapper with small gap */
+.newsletter-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 50px;
+  gap: 10px;
+}
+
+/* ==== HEADING ==== */
+.newsletter-heading {
+  max-width: 920px;
+  font-family: "Arimo", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 50px;
+  line-height: 78px;
+  letter-spacing: 0;
+  text-align: center;
+  color: #ffffff;
+  /* margin: 0 0 24px 0; */
+}
+
+/* ==== FORM (email + button) ==== */
+.newsletter-form {
+  display: grid;
+  align-items: center;
+  gap: 10px;
+  grid-template-columns: auto auto;
+}
+
+/* Your Email input */
+.newsletter-input {
+  max-width: 305px;
+  height: 72px;
+  border-radius: 15px;
+  padding: 0 27px;
+  border: none;
+  outline: none;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #111111;
+  background: #ffffff;
+}
+
+/* Submit button */
+.newsletter-button {
+  width: 239px;
+  height: 72px;
+  border-radius: 15px;
+  padding-top: 27px;
+  padding-right: 79px;
+  padding-bottom: 27px;
+  padding-left: 79px;
+  border: none;
+  cursor: pointer;
+  background: #ffffff;
+  color: #111111;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.newsletter-button:hover {
+  opacity: 0.9;
+}
+
+.newsletter-arrow {
+  font-size: 18px;
+}
+
+/* ==== SUBTEXT ==== */
+.newsletter-subtext {
+  max-width: 920px;
+  height: 29px;
+  margin: 24px 0 0 0;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0;
+  text-align: center;
+  color: #ffffff;
+}

@@ -1,0 +1,226 @@
+.partners {
+  padding: 6rem 1.5rem;
+  background-color: #FDFDF3;
+  display: flex;
+  justify-content: center;
+}
+
+@media (min-width: 768px) {
+  .partners {
+    padding: 8rem 4rem;
+  }
+}
+
+.partners__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4rem;
+  max-width: 75rem;
+  width: 100%;
+}
+
+@media (min-width: 1024px) {
+  .partners__container {
+    flex-direction: row;
+    align-items: center;
+    gap: 6rem;
+  }
+}
+
+/* Image Styling */
+.partners__image-wrapper {
+  flex: 1;
+  width: 100%;
+  max-width: 500px;
+  position: relative;
+}
+
+.partners__image {
+  width: 100%;
+  height: auto;
+  display: block;
+  /* Matching the unique rounded shape from the image: 
+     Top-Left: Rounded
+     Top-Right: Rounded
+     Bottom-Right: Rounded
+     Bottom-Left: Rounded
+     Actually looks like a generous border radius on all corners, maybe 40px+ 
+     Or specifically Top-Left and Bottom-Right are larger?
+     Let's go with a uniform large radius for a soft look.
+  */
+  border-radius: 40px; 
+  box-shadow: 0 20px 40px -10px rgba(0,0,0,0.1);
+}
+
+/* Content Styling */
+.partners__content {
+  flex: 1;
+  text-align: left;
+}
+
+.partners__title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2.5rem;
+  color: #3e4c59;
+  margin-bottom: 1.5rem;
+  font-weight: 400;
+}
+
+@media (min-width: 768px) {
+  .partners__title {
+    font-size: 3.5rem;
+  }
+}
+
+.partners__text {
+  font-family: "Inter", sans-serif;
+  color: #8D7F73; /* A warm brownish grey or just #666? Image looks earthy/warm grey */
+  color: #9CA3AF; /* Slate 400ish? The image text is a bit warm gold/brown. Let's try to match. */
+  color: #A3907F; /* Muted warm beige-brown */
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+  max-width: 35rem;
+}
+
+.partners__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: "Inter", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #3e4c59;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  transition: opacity 0.3s;
+}
+
+.partners__link:hover {
+  opacity: 0.7;
+}
+
+/* Grow With Us Section */
+.partners-grow {
+  background-color: #3e4c59; /* Dark Blue/Grey */
+  padding: 4rem 1.5rem;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+@media (min-width: 1440px) {
+  .partners-grow {
+     /* Target height approx 578px. 
+        If content + padding = 578. 
+        Let's try to constrain it or use padding to reach that visual weight. 
+        1920x578 is the full strip.
+     */
+    padding: 3.5rem 0; 
+    min-height: 578px;
+    box-sizing: border-box;
+  }
+}
+
+.partners-grow__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+  max-width: 75rem;
+  width: 100%;
+}
+
+@media (min-width: 1024px) {
+  .partners-grow__container {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center; /* Centered content block */
+    gap: 5rem;
+  }
+}
+
+.partners-grow__image-wrapper {
+  flex: 0 0 auto;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+/* The circle overlaps the section boundaries in the design sometimes, 
+   but here it looks contained. 
+   Circle size in screenshot seems large.
+*/
+.partners-grow__image-circle {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: none;
+}
+
+@media (min-width: 768px) {
+  .partners-grow__image-circle {
+    width: 420px;
+    height: 420px;
+  }
+}
+
+.partners-grow__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.partners-grow__content {
+  flex: 0 0 auto;
+  text-align: left;
+  max-width: 600px;
+}
+
+.partners-grow__title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2.25rem;
+  font-weight: 400;
+  margin-bottom: 1rem;
+  line-height: 1.3;
+}
+
+@media (min-width: 768px) {
+  .partners-grow__title {
+    font-size: 3rem;
+  }
+}
+
+.partners-grow__text {
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  color: #CBD5E1;
+  margin-bottom: 2rem;
+  max-width: 32rem;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+.partners-grow__btn {
+  background-color: #FDFDF3;
+  color: #3e4c59;
+  padding: 0.875rem 2rem;
+  border-radius: 6px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.partners-grow__btn:hover {
+  transform: translateY(-2px);
+  background-color: #fff;
+}

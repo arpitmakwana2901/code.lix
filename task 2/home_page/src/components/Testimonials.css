@@ -1,0 +1,136 @@
+.testimonials {
+  padding: 6rem 0; /* No horizontal padding on container to let scroll go full width if needed, but we used a wrapper */
+  background-color: #FDFDF3;
+  overflow: hidden; /* Hide scrollbar if feasible or just let it scroll */
+}
+
+@media (min-width: 768px) {
+  .testimonials {
+    padding: 8rem 0;
+  }
+}
+
+.testimonials__container {
+  /* max-width: 80rem;  Removed max-width constraint for the scroll track to flow naturally, 
+     or keep it if we want the title centered and scroll within.
+     Let's keep title aligned with page content.
+  */
+  width: 100%;
+}
+
+.testimonials__title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2.5rem;
+  color: #3e4c59;
+  text-align: left;
+  margin-bottom: 3rem;
+  margin-left: 1.5rem; /* Match default mobile padding */
+  font-weight: 400;
+}
+
+@media (min-width: 768px) {
+  .testimonials__title {
+    font-size: 3.5rem;
+    margin-left: max(4rem, calc(50% - 40rem)); /* Attempt to align with general page grid */
+    margin-bottom: 4rem;
+  }
+}
+
+.testimonials__scroll-wrapper {
+  overflow-x: auto;
+  padding-bottom: 2rem; /* Space for scrollbar if visible */
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge */
+  /* Compensate padding to show first card aligned but allow scrolling */
+  padding-left: 1.5rem; 
+  padding-right: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .testimonials__scroll-wrapper {
+    padding-left: max(4rem, calc(50% - 40rem));
+    padding-right: 4rem;
+  }
+}
+
+.testimonials__scroll-wrapper::-webkit-scrollbar {
+  display: none;
+}
+
+.testimonials__track {
+  display: flex;
+  gap: 2rem;
+  width: max-content; /* Ensure it takes full width of children */
+}
+
+/* Card Styling */
+.testimonial-card {
+  background-color: #FFF0ED; /* Light Pink - visually matched from image */
+  border-radius: 12px;
+  padding: 2.5rem 2rem;
+  width: 300px;
+  flex-shrink: 0;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 320px;
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .testimonial-card {
+    width: 350px;
+    height: 380px;
+  }
+}
+
+.testimonial-card__dot {
+  width: 12px;
+  height: 12px;
+  background-color: #3e4c59;
+  border-radius: 50%;
+  margin-bottom: 1.5rem;
+}
+
+.testimonial-card__name {
+  font-family: "Inter", sans-serif; /* Or Serif? Image looks clean sans like Inter or similar */
+  font-family: "Cormorant Garamond", serif; /* Let's check closely. "Riya M." looks like Cormorant actually? No, it's clean sans. */
+  font-family: "Inter", sans-serif;
+  font-size: 1.5rem;
+  color: #3e4c59;
+  font-weight: 400;
+  margin-bottom: 1rem;
+}
+
+.testimonial-card__text {
+  font-family: "Inter", sans-serif;
+  font-size: 0.95rem;
+  color: #52525B; /* Zinc 600 */
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  flex-grow: 1;
+  position: relative;
+  z-index: 2; /* Above watermark */
+}
+
+.testimonial-card__rating {
+  display: flex;
+  gap: 0.25rem;
+  position: relative;
+  z-index: 2;
+}
+
+/* Watermark */
+.testimonial-card__watermark {
+  position: absolute;
+  bottom: -20px;
+  right: 10px;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 12rem;
+  color: #3e4c59;
+  opacity: 0.05;
+  line-height: 1;
+  pointer-events: none;
+  z-index: 1;
+}

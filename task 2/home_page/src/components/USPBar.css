@@ -1,0 +1,35 @@
+.usp-bar {
+  background-color: #3e4c59; /* Matching the dark grey-blue from screenshot */
+  padding: 1.5rem 0;
+  width: 100%;
+  overflow: hidden;
+}
+
+.usp-bar__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  color: #fff;
+}
+
+.usp-bar__item {
+  font-family: "Inter", sans-serif;
+  font-size: 1.125rem; /* lg */
+  font-weight: 400;
+  letter-spacing: 0.025em;
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  /* On mobile/tablet, maybe make it scroll or wrap? 
+     The screenshot suggests a straight bar. Let's make it scrollable for mobile if needed 
+     or just wrap. For now, flex-wrap with center. */
+  .usp-bar__container {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem 2rem;
+  }
+}
