@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap');
+
+.navbar {
+  width: 100%;
+  background-color: #FCFBF6; /* Match page background */
+  padding: 1.5rem 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  font-family: 'Outfit', sans-serif;
+}
+
+.navbar__logo {
+  display: flex;
+  align-items: center;
+}
+
+.navbar__title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  font-weight: 500;
+  color: #1A1A1A;
+  letter-spacing: 0.15em;
+  margin: 0;
+}
+
+.navbar__links {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.navbar__link {
+  text-decoration: none;
+  color: #4B5563;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  transition: color 0.3s;
+}
+
+.navbar__link:hover {
+  color: #1A1A1A;
+}
+
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.navbar__login {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+  color: #4B5563;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.navbar__cart-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  color: #4B5563;
+  display: flex;
+  align-items: center;
+}
+
+.navbar__mobile-menu {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .navbar__links, .navbar__login {
+    display: none;
+  }
+  .navbar__mobile-menu {
+    display: block;
+  }
+  .navbar {
+    padding: 1rem 4%;
+  }
+  .navbar__title {
+    font-size: 1.8rem;
+  }
+}

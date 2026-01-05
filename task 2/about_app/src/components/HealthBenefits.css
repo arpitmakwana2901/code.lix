@@ -1,0 +1,83 @@
+.health-benefits {
+  padding: 4rem 1.5rem;
+  background-color: #fdfdf3;
+  width: 100%;
+}
+
+.health-benefits__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.health-benefits__title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2.5rem;
+  font-weight: 400;
+  color: #3e4c5e;
+  margin-bottom: 3rem;
+  line-height: 1.2;
+}
+
+.health-benefits__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  justify-items: center;
+}
+
+@media (min-width: 640px) {
+  .health-benefits__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .health-benefits__grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.health-benefits__card {
+  background-color: #ffebe6; /* Pale pink */
+  width: 100%;
+  max-width: 280px;
+  height: 350px; /* Fixed height for consistent look */
+  border-radius: 100px; /* Large radius for pill/oval shape */
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  transition: transform 0.3s ease;
+}
+
+.health-benefits__card:hover {
+  transform: translateY(-5px);
+}
+
+.health-benefits__icon-wrapper {
+  color: #3e4c5e;
+}
+
+.health-benefits__icon {
+  width: 48px;
+  height: 48px;
+}
+
+.health-benefits__text {
+  font-family: "Cormorant Garamond", serif; /* Design looks like serif/mix. Title is serif, body looks clean serif or sans. Let's use Cormorant for a more elegant look or Inter. Screenshot looks like serif.*/
+  font-family: "Inter", sans-serif; /* Actually looks sans-serif in the screenshot but elegant. Let's stick to Inter but maybe larger font size. Wait, looking closely at crop 4... "Reduced Risk of TSS" looks like serif (Cormorant). */
+  font-family: "Cormorant Garamond", serif; 
+  font-size: 1.5rem;
+  line-height: 1.3;
+  color: #3e4c5e;
+  font-weight: 400;
+}
+
+@media (min-width: 768px) {
+  .health-benefits__title {
+    font-size: 3rem;
+  }
+}

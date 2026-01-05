@@ -1,0 +1,228 @@
+.reviews {
+  background-color: #FDFDF3;
+  padding: 4rem 1.5rem;
+}
+
+.reviews__container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Tabs */
+.reviews__tabs {
+  display: flex;
+  gap: 2rem;
+  border-bottom: 1px solid rgba(15, 33, 55, 0.15);
+  margin-bottom: 3rem;
+}
+
+.reviews__tab {
+  padding: 0.75rem 0;
+  font-size: 1rem;
+  color: rgba(15, 33, 55, 0.5);
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -1px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: 400;
+}
+
+.reviews__tab.active {
+  color: #0F2137;
+  border-bottom-color: #0F2137;
+  font-weight: 500;
+}
+
+/* Content */
+.reviews__content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+}
+
+@media (min-width: 768px) {
+  .reviews__content {
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: start;
+  }
+}
+
+/* Reviews Display */
+.reviews__display {
+  position: relative;
+}
+
+.reviews__cards {
+  position: relative;
+  height: 320px;
+  overflow: visible;
+  display: flex;
+  gap: 1.5rem;
+}
+
+@media (max-width: 767px) {
+  .reviews__cards {
+    height: 350px;
+  }
+}
+
+.reviews__card {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: calc(50% - 0.75rem);
+  background-color: #F9E5E3;
+  border-radius: 12px;
+  padding: 2rem 1.75rem;
+  transition: all 0.5s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+@media (max-width: 767px) {
+  .reviews__card {
+    width: 100%;
+  }
+}
+
+.reviews__card-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #0F2137;
+}
+
+.reviews__card-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.35rem;
+  color: #0F2137;
+  font-weight: 400;
+  margin: 0;
+}
+
+.reviews__card-text {
+  color: rgba(15, 33, 55, 0.65);
+  line-height: 1.65;
+  font-size: 0.9rem;
+  margin: 0;
+  flex: 1;
+}
+
+.reviews__card-stars {
+  display: flex;
+  gap: 0.25rem;
+  margin-top: 0.5rem;
+}
+
+/* Navigation */
+.reviews__navigation {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.reviews__nav-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(15, 33, 55, 0.3);
+  background-color: transparent;
+  color: #0F2137;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.reviews__nav-btn:hover {
+  background-color: #0F2137;
+  color: #FDFDF3;
+  border-color: #0F2137;
+}
+
+/* Review Form */
+.reviews__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.reviews__form-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.65rem;
+  color: #0F2137;
+  font-weight: 400;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.reviews__form-textarea {
+  width: 100%;
+  min-height: 110px;
+  padding: 1rem 1.25rem;
+  border: 1px solid rgba(15, 33, 55, 0.25);
+  border-radius: 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9rem;
+  resize: vertical;
+  background-color: #FFFFFF;
+  color: #0F2137;
+}
+
+.reviews__form-textarea::placeholder {
+  color: rgba(15, 33, 55, 0.4);
+}
+
+.reviews__form-textarea:focus {
+  outline: none;
+  border-color: #0F2137;
+}
+
+.reviews__form-rating {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.reviews__form-label {
+  font-size: 0.95rem;
+  color: #0F2137;
+  font-weight: 500;
+}
+
+.reviews__form-stars {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.reviews__form-star {
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.reviews__form-star:hover {
+  transform: scale(1.15);
+}
+
+.reviews__form-submit {
+  background-color: #2C3B4F;
+  color: #FFFFFF;
+  padding: 0.875rem 2.5rem;
+  border-radius: 8px;
+  border: none;
+  font-weight: 500;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  align-self: flex-start;
+}
+
+.reviews__form-submit:hover {
+  background-color: #1F2A38;
+}

@@ -1,0 +1,82 @@
+.comparison {
+  padding: 4rem 1.5rem;
+  background-color: #fdfdf3;
+  width: 100%;
+}
+
+.comparison__container {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.comparison__title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2.5rem;
+  font-weight: 400;
+  color: #3e4c5e; /* Dark shell */
+  margin-bottom: 3rem;
+}
+
+.comparison__table-wrapper {
+  overflow-x: auto;
+  border-radius: 8px;
+  border: 1px solid #dcdcdc;
+}
+
+.comparison__table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px; /* Ensure table doesn't squash too much */
+}
+
+.comparison__header {
+  padding: 1.5rem;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #3e4c5e;
+  border-bottom: 1px solid #dcdcdc;
+  text-align: center;
+  width: 33.33%;
+}
+
+.comparison__header--amara {
+  background-color: #ffebe6; /* Pale pink */
+  color: #3e4c5e;
+  /* Logo font style if needed, but text is fine for now. 
+     The design has the logo + 'organic Pads'. 
+     We can style the text to look a bit like it or use an image later.
+  */
+}
+
+.comparison__cell {
+  padding: 1.5rem;
+  font-family: "Inter", sans-serif;
+  font-size: 0.95rem;
+  color: #555;
+  border-bottom: 1px solid #dcdcdc;
+  text-align: center;
+}
+
+.comparison__cell--amara {
+  background-color: #ffebe6; /* Pale pink */
+  color: #3e4c5e;
+  font-weight: 500;
+}
+
+.comparison__feature {
+  font-weight: 500;
+  color: #3e4c5e;
+}
+
+/* Remove bottom border for the last row */
+tr:last-child .comparison__cell {
+  border-bottom: none;
+}
+
+@media (min-width: 768px) {
+  .comparison__title {
+    font-size: 3rem;
+  }
+}

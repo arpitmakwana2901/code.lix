@@ -1,0 +1,74 @@
+.purpose {
+  padding: 4rem 1.5rem;
+  background-color: #fdfdf3;
+  width: 100%;
+}
+
+.purpose__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.purpose__title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2.5rem;
+  font-weight: 400;
+  color: #0f2137; /* Dark shell */
+  margin-bottom: 3rem;
+  letter-spacing: 0.02em;
+}
+
+.purpose__cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .purpose__cards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.purpose__card {
+  background-color: #ffebe6; /* Pale pink/peach */
+  padding: 2.5rem;
+  border-radius: 12px;
+  text-align: left;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.purpose__card:hover {
+  transform: translateY(-5px);
+}
+
+.purpose__dot {
+  width: 12px;
+  height: 12px;
+  background-color: #3e4c5e; /* Darker navy/grey from image dot */
+  border-radius: 50%;
+  margin-bottom: 1.5rem;
+}
+
+.purpose__card-title {
+  font-family: "Inter", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #3e4c5e;
+  margin-bottom: 1rem;
+}
+
+.purpose__card-text {
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: rgba(62, 76, 94, 0.8);
+}
+
+@media (min-width: 768px) {
+  .purpose__title {
+    font-size: 3.5rem;
+  }
+}

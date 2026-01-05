@@ -1,0 +1,142 @@
+.contact-container {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Hero Section */
+.contact-hero {
+  display: flex;
+  align-items: flex-start;
+  gap: 60px;
+  margin-bottom: 80px;
+}
+
+.contact-hero__image {
+  flex: 1;
+}
+
+.contact-hero__image img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.contact-hero__info-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 400px;
+}
+
+.info-box-content {
+  max-width: 500px;
+}
+
+.info-box-content h2 {
+  font-size: 42px;
+  font-weight: 500;
+  color: #2c3e50;
+  margin-bottom: 25px;
+  line-height: 1.2;
+}
+
+.info-box-description {
+  font-family: 'Outfit', sans-serif;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.info-box-divider {
+  border-bottom: 1px dashed #ccc;
+  margin: 20px 0;
+}
+
+.info-box-details p {
+  font-family: 'Outfit', sans-serif;
+  color: #333;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+/* Form Section */
+.contact-form-section {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.form-title {
+  font-size: 48px;
+  font-weight: 500;
+  color: #2c3e50;
+  margin-bottom: 40px;
+}
+
+.contact-form {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group input, 
+.form-group textarea {
+  width: 100%;
+  padding: 15px 20px;
+  border: 1px solid #c8d1d8;
+  border-radius: 50px; /* Highly rounded inputs */
+  font-family: 'Outfit', sans-serif;
+  font-size: 16px;
+  background-color: transparent;
+  transition: border-color 0.3s ease;
+}
+
+.form-group textarea {
+  border-radius: 25px; /* Less rounded for textarea but still rounded */
+  resize: vertical;
+}
+
+.form-group input:focus, 
+.form-group textarea:focus {
+  outline: none;
+  border-color: #2c3e50;
+}
+
+.submit-btn {
+  background-color: #3d4852;
+  color: #fff;
+  padding: 15px 40px;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 500;
+  align-self: center;
+  min-width: 250px;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #2c363d;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .contact-hero {
+    flex-direction: column;
+    gap: 40px;
+  }
+  
+  .contact-hero__info-box {
+    min-height: auto;
+  }
+  
+  .info-box-content {
+    max-width: 100%;
+    text-align: center;
+  }
+}

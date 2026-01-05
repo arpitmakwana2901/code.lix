@@ -1,0 +1,90 @@
+.story {
+  padding: 4rem 1.5rem;
+  background-color: #fdfdf3;
+  width: 100%;
+}
+
+.story__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .story__container {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 4rem;
+  }
+}
+
+/* Image Styling */
+.story__image-wrapper {
+  flex: 1;
+  width: 100%;
+  max-width: 500px;
+}
+
+.story__image {
+  width: 100%;
+  height: auto;
+  display: block;
+  /* Specific border radius from design: 
+     Top-left: Rounded
+     Top-right: Rounded
+     Bottom-right: Rounded
+     Bottom-left: Smaller/Sharp radius? 
+     Looking at image again: looks like TR, BR, BL are rounded, TL is rounded too but maybe different curvature.
+     Wait, the shape in the design 'uploaded_image_0' shows a shape where:
+     Top Left: Large Curve
+     Top Right: Large Curve
+     Bottom Right: Large Curve
+     Bottom Left: It looks almost sharp or very small radius.
+  */
+  border-radius: 15rem 15rem 15rem 0; /* Approximate the blob shape */
+  object-fit: cover;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* Content Styling */
+.story__content {
+  flex: 1;
+  padding-top: 1rem;
+}
+
+.story__title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2.5rem;
+  font-weight: 400;
+  color: #0f2137; /* Dark navy */
+  margin-bottom: 2rem;
+  line-height: 1.2;
+}
+
+.story__text p {
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: rgba(15, 33, 55, 0.6); /* Muted text color */
+  margin-bottom: 1.5rem;
+}
+
+.story__text p:last-child {
+  margin-bottom: 2rem;
+}
+
+.story__signature {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2rem;
+  color: #0f2137;
+  margin-top: 1rem;
+}
+
+@media (min-width: 768px) {
+  .story__title {
+    font-size: 3.5rem;
+  }
+}
